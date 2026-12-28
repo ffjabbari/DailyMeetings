@@ -11,51 +11,51 @@
 <a href="#how">How to read this</a><a href="#call">The call</a><a href="#words">Words</a><a href="#agent">The agent</a><a href="#connect">Connections</a><a href="#seq">Notes for a call Fred joined elsewhere</a></aside>
 <main class="main">
 <div class="section" id="how"><div class="sh"><h2>How to read this</h2></div>
-<div class="card"><ul><li>Google has it? says whether Google Meet does this today (Yes, Partly or No). No means it is part of the agentic superset.</li><li>Version 1 is my proposal for what to build first: Keep, Later, or Decide (Fred chooses).</li><li>Proposed now: 8 of 21 use cases kept for version 1.</li><li>IDs are stable so requirements and tests can trace to them.</li></ul></div>
+<div class="card"><ul><li>Google has it? says whether Google Meet does this today (Yes, Partly or No). No means it is part of the agentic superset.</li><li>Version 1 is my proposal for what to build first: Keep, Later, or Decide (Fred chooses).</li><li>Mode: <b>Wrap</b> (Google or Microsoft does it; we connect), <b>Own</b> (we do it), <b>Both</b> (theirs with ours on top). It is a setting and can change later.</li><li>Proposed now: 8 of 21 use cases kept for version 1.</li><li>IDs are stable so requirements and tests can trace to them.</li></ul></div>
 </div>
 
 <div class="section" id="call"><div class="sh"><h2>The call</h2></div>
 <div class="card flush"><table>
-<tr><th>ID</th><th>Use case</th><th>What happens</th><th>Google has it?</th><th>Version 1</th></tr>
-<tr><td><b>UC-M01</b></td><td>Start or join a meeting</td><td>From the calendar event or a link, in the browser</td><td>Yes</td><td><span class="pill open">Later</span></td></tr>
-<tr><td><b>UC-M02</b></td><td>Audio and video</td><td>Camera, microphone, mute, speaker view and grid</td><td>Yes</td><td><span class="pill open">Later</span></td></tr>
-<tr><td><b>UC-M03</b></td><td>Screen sharing</td><td>Share a screen or a window</td><td>Yes</td><td><span class="pill open">Later</span></td></tr>
-<tr><td><b>UC-M04</b></td><td>Chat and reactions</td><td>In-meeting chat, hand raise, reactions</td><td>Yes</td><td><span class="pill open">Later</span></td></tr>
-<tr><td><b>UC-M05</b></td><td>Host controls</td><td>Waiting room, mute others, remove</td><td>Yes</td><td><span class="pill open">Later</span></td></tr>
-<tr><td><b>UC-M06</b></td><td>Guests without accounts</td><td>Join by link</td><td>Yes</td><td><span class="pill open">Later</span></td></tr>
-<tr><td><b>UC-M07</b></td><td>Breakout rooms, polls, Q and A</td><td>As in Meet</td><td>Yes</td><td><span class="pill open">Later</span></td></tr>
+<tr><th>ID</th><th>Use case</th><th>What happens</th><th>Google has it?</th><th>Mode</th><th>Version 1</th></tr>
+<tr><td><b>UC-M01</b></td><td>Start or join a meeting</td><td>From the calendar event or a link, in the browser</td><td>Yes</td><td>Wrap</td><td><span class="pill open">Later</span></td></tr>
+<tr><td><b>UC-M02</b></td><td>Audio and video</td><td>Camera, microphone, mute, speaker view and grid</td><td>Yes</td><td>Wrap</td><td><span class="pill open">Later</span></td></tr>
+<tr><td><b>UC-M03</b></td><td>Screen sharing</td><td>Share a screen or a window</td><td>Yes</td><td>Wrap</td><td><span class="pill open">Later</span></td></tr>
+<tr><td><b>UC-M04</b></td><td>Chat and reactions</td><td>In-meeting chat, hand raise, reactions</td><td>Yes</td><td>Wrap</td><td><span class="pill open">Later</span></td></tr>
+<tr><td><b>UC-M05</b></td><td>Host controls</td><td>Waiting room, mute others, remove</td><td>Yes</td><td>Wrap</td><td><span class="pill open">Later</span></td></tr>
+<tr><td><b>UC-M06</b></td><td>Guests without accounts</td><td>Join by link</td><td>Yes</td><td>Wrap</td><td><span class="pill open">Later</span></td></tr>
+<tr><td><b>UC-M07</b></td><td>Breakout rooms, polls, Q and A</td><td>As in Meet</td><td>Yes</td><td>Wrap</td><td><span class="pill open">Later</span></td></tr>
 </table></div>
 </div>
 
 <div class="section" id="words"><div class="sh"><h2>Words</h2></div>
 <div class="card flush"><table>
-<tr><th>ID</th><th>Use case</th><th>What happens</th><th>Google has it?</th><th>Version 1</th></tr>
-<tr><td><b>UC-M08</b></td><td>Live captions</td><td>From Transcribe streaming</td><td>Yes</td><td><span class="pill open">Later</span></td></tr>
-<tr><td><b>UC-M09</b></td><td>Recording</td><td>On request, announced, kept for a set time</td><td>Yes</td><td><span class="pill">Decide</span></td></tr>
-<tr><td><b>UC-M10</b></td><td>Transcript</td><td>With speakers and times</td><td>Yes</td><td><span class="pill lean">Keep</span></td></tr>
-<tr><td><b>UC-M11</b></td><td>Notes from an outside call</td><td>From a recording or transcript Fred provides (Zoom, Meet)</td><td>No</td><td><span class="pill lean">Keep</span></td></tr>
+<tr><th>ID</th><th>Use case</th><th>What happens</th><th>Google has it?</th><th>Mode</th><th>Version 1</th></tr>
+<tr><td><b>UC-M08</b></td><td>Live captions</td><td>From Transcribe streaming</td><td>Yes</td><td>Wrap</td><td><span class="pill open">Later</span></td></tr>
+<tr><td><b>UC-M09</b></td><td>Recording</td><td>On request, announced, kept for a set time</td><td>Yes</td><td>Wrap</td><td><span class="pill">Decide</span></td></tr>
+<tr><td><b>UC-M10</b></td><td>Transcript</td><td>With speakers and times</td><td>Yes</td><td>Both</td><td><span class="pill lean">Keep</span></td></tr>
+<tr><td><b>UC-M11</b></td><td>Notes from an outside call</td><td>From a recording or transcript Fred provides (Zoom, Meet)</td><td>No</td><td>Own</td><td><span class="pill lean">Keep</span></td></tr>
 </table></div>
 </div>
 
 <div class="section" id="agent"><div class="sh"><h2>The agent</h2></div>
 <div class="card flush"><table>
-<tr><th>ID</th><th>Use case</th><th>What happens</th><th>Google has it?</th><th>Version 1</th></tr>
-<tr><td><b>UC-M12</b></td><td>Briefing before</td><td>Agenda, people, open to-dos, last decisions</td><td>No</td><td><span class="pill open">Later</span></td></tr>
-<tr><td><b>UC-M13</b></td><td>Decisions and action items</td><td>Pulled from the transcript, with owners and due dates</td><td>Partly</td><td><span class="pill lean">Keep</span></td></tr>
-<tr><td><b>UC-M14</b></td><td>Ask during the meeting</td><td>Private answers to Fred from the live transcript</td><td>Partly</td><td><span class="pill open">Later</span></td></tr>
-<tr><td><b>UC-M15</b></td><td>Ask across meetings</td><td>Answers with citations to transcripts</td><td>No</td><td><span class="pill lean">Keep</span></td></tr>
-<tr><td><b>UC-M16</b></td><td>Follow-up package</td><td>Minutes, to-dos, holds and a recap draft, for approval</td><td>Partly</td><td><span class="pill lean">Keep</span></td></tr>
-<tr><td><b>UC-M17</b></td><td>Voice commands in the meeting</td><td>"Start recording", "add an action item"</td><td>No</td><td><span class="pill open">Later</span></td></tr>
+<tr><th>ID</th><th>Use case</th><th>What happens</th><th>Google has it?</th><th>Mode</th><th>Version 1</th></tr>
+<tr><td><b>UC-M12</b></td><td>Briefing before</td><td>Agenda, people, open to-dos, last decisions</td><td>No</td><td>Own</td><td><span class="pill open">Later</span></td></tr>
+<tr><td><b>UC-M13</b></td><td>Decisions and action items</td><td>Pulled from the transcript, with owners and due dates</td><td>Partly</td><td>Own</td><td><span class="pill lean">Keep</span></td></tr>
+<tr><td><b>UC-M14</b></td><td>Ask during the meeting</td><td>Private answers to Fred from the live transcript</td><td>Partly</td><td>Own</td><td><span class="pill open">Later</span></td></tr>
+<tr><td><b>UC-M15</b></td><td>Ask across meetings</td><td>Answers with citations to transcripts</td><td>No</td><td>Own</td><td><span class="pill lean">Keep</span></td></tr>
+<tr><td><b>UC-M16</b></td><td>Follow-up package</td><td>Minutes, to-dos, holds and a recap draft, for approval</td><td>Partly</td><td>Own</td><td><span class="pill lean">Keep</span></td></tr>
+<tr><td><b>UC-M17</b></td><td>Voice commands in the meeting</td><td>"Start recording", "add an action item"</td><td>No</td><td>Own</td><td><span class="pill open">Later</span></td></tr>
 </table></div>
 </div>
 
 <div class="section" id="connect"><div class="sh"><h2>Connections</h2></div>
 <div class="card flush"><table>
-<tr><th>ID</th><th>Use case</th><th>What happens</th><th>Google has it?</th><th>Version 1</th></tr>
-<tr><td><b>UC-M18</b></td><td>Room per calendar event</td><td>Created by DailyCalendar's agent</td><td>Yes</td><td><span class="pill open">Later</span></td></tr>
-<tr><td><b>UC-M19</b></td><td>Minutes to DailyDocuments</td><td>Same format every time</td><td>No</td><td><span class="pill lean">Keep</span></td></tr>
-<tr><td><b>UC-M20</b></td><td>Action items to DailyNotes</td><td>As checklist to-dos</td><td>No</td><td><span class="pill lean">Keep</span></td></tr>
-<tr><td><b>UC-M21</b></td><td>Morning tile</td><td>Today's meetings and open action items</td><td>No</td><td><span class="pill lean">Keep</span></td></tr>
+<tr><th>ID</th><th>Use case</th><th>What happens</th><th>Google has it?</th><th>Mode</th><th>Version 1</th></tr>
+<tr><td><b>UC-M18</b></td><td>Room per calendar event</td><td>Created by DailyCalendar's agent</td><td>Yes</td><td>Wrap</td><td><span class="pill open">Later</span></td></tr>
+<tr><td><b>UC-M19</b></td><td>Minutes to DailyDocuments</td><td>Same format every time</td><td>No</td><td>Own</td><td><span class="pill lean">Keep</span></td></tr>
+<tr><td><b>UC-M20</b></td><td>Action items to DailyNotes</td><td>As checklist to-dos</td><td>No</td><td>Own</td><td><span class="pill lean">Keep</span></td></tr>
+<tr><td><b>UC-M21</b></td><td>Morning tile</td><td>Today's meetings and open action items</td><td>No</td><td>Own</td><td><span class="pill lean">Keep</span></td></tr>
 </table></div>
 </div>
 
